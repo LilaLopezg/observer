@@ -1,0 +1,13 @@
+body{
+background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' version='1.1' xmlns:xlink='http://www.w3.org/1999/xlink' xmlns:svgjs='http://svgjs.dev/svgjs' width='1440' height='560' preserveAspectRatio='none' viewBox='0 0 1440 560'%3e%3cg mask='url(%26quot%3b%23SvgjsMask1000%26quot%3b)' fill='none'%3e%3crect width='1440' height='560' x='0' y='0' fill='%230e2a47'%3e%3c/rect%3e%3cpath d='M -683.4911670685096%2c91 C -587.49%2c170.6 -395.49%2c468.4 -203.4911670685096%2c489 C -11.49%2c509.6 84.51%2c213.8 276.50883293149036%2c194 C 468.51%2c174.2 564.51%2c409.6 756.5088329314904%2c390 C 948.51%2c370.4 1099.81%2c116.8 1236.5088329314904%2c96 C 1373.21%2c75.2 1399.3%2c248 1440%2c286' stroke='rgba(51%2c 121%2c 194%2c 0.58)' stroke-width='2'%3e%3c/path%3e%3cpath d='M -37.96354941561532%2c417 C 58.04%2c388.6 250.04%2c271.8 442.0364505843847%2c275 C 634.04%2c278.2 730.04%2c464.8 922.0364505843847%2c433 C 1114.04%2c401.2 1210.04%2c127 1402.0364505843847%2c116 C 1594.04%2c105 1874.44%2c385.6 1882.0364505843847%2c378 C 1889.63%2c370.4 1528.41%2c138 1440%2c78' stroke='rgba(51%2c 121%2c 194%2c 0.58)' stroke-width='2'%3e%3c/path%3e%3cpath d='M -774.9703365019304%2c112 C -678.97%2c183.6 -486.97%2c438.6 -294.97033650193043%2c470 C -102.97%2c501.4 -6.97%2c262.6 185.02966349806957%2c269 C 377.03%2c275.4 473.03%2c517 665.0296634980696%2c502 C 857.03%2c487 990.04%2c196.8 1145.0296634980696%2c194 C 1300.02%2c191.2 1381.01%2c429.2 1440%2c488' stroke='rgba(51%2c 121%2c 194%2c 0.58)' stroke-width='2'%3e%3c/path%3e%3cpath d='M -927.6634665839808%2c386 C -831.66%2c353.6 -639.66%2c229.8 -447.66346658398083%2c224 C -255.66%2c218.2 -159.66%2c382 32.336533416019165%2c357 C 224.34%2c332 320.34%2c84.8 512.3365334160192%2c99 C 704.34%2c113.2 806.8%2c435.2 992.3365334160192%2c428 C 1177.87%2c420.8 1350.47%2c136 1440%2c63' stroke='rgba(51%2c 121%2c 194%2c 0.58)' stroke-width='2'%3e%3c/path%3e%3c/g%3e%3cdefs%3e%3cmask id='SvgjsMask1000'%3e%3crect width='1440' height='560' fill='white'%3e%3c/rect%3e%3c/mask%3e%3c/defs%3e%3c/svg%3e");
+background-size: cover;
+background-attachment: fixed;
+}
+
+#titulo{
+    background: rgb(19,55,87) !important;
+}
+
+#barra_pas{
+    background: rgb(19,55,87) !important;
+}

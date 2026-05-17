@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <title>Year-over-Year Growth Rate </title>
+</head>
+
+<body>
+    <canvas id="tviChart" width="800" height="400"></canvas>
+    
+    <div class="container my-4">
+        <h5>Author Data and TVI</h5>
+        <div class="table-responsive">
+            <table class="table table-bordered table-striped align-middle">
+                <thead class="table-dark">
+                    <tr>
+                        <th>Year</th>
+                        <th>Number of Authors</th>
+                        <th>TVI (%)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1991</td>
+                        <td>161</td>
+                        <td>-</td>
+                    </tr>
+                    <tr>
+                        <td>1992</td>
+                        <td>250</td>
+                        <td>55.28</td>
+                    </tr>
+                    <tr>
+                        <td>1993</td>
+                        <td>245</td>
+                        <td>-2.00</td>
+                    </tr>
+                    <tr>
+                        <td>1994</td>
+                        <td>309</td>
+                        <td>26.12</td>
+                    </tr>
+                    <tr>
+                        <td>1995</td>
+                        <td>283</td>
+                        <td>-8.41</td>
+                    </tr>
+                    <tr>
+                        <td>1996</td>
+                        <td>315</td>
+                        <td>11.31</td>
+                    </tr>
+                    <tr>
+                        <td>1997</td>
+                        <td>381</td>
+                        <td>20.95</td>
+                    </tr>
+                    <tr>
+                        <td>1998</td>
+                        <td>371</td>
+                        <td>-2.62</td>
+                    </tr>
+                    <tr>
+                        <td>1999</td>
+                        <td>403</td>
+                        <td>8.62</td>
+                    </tr>
+                    <tr>
+                        <td>2000</td>
+                        <td>437</td>
+                        <td>8.44</td>
+                    </tr>
+                    <tr>
+                        <td>2001</td>
+                        <td>358</td>
+                        <td>-18.04</td>
+                    </tr>
+                    <tr>
+                        <td>2002</td>
+                        <td>578</td>
+                        <td>61.45</td>
+                    </tr>
+                    <tr>
+                        <td>2003</td>
+                        <td>833</td>
+                        <td>44.12</td>
+                    </tr>
+                    <tr>
+                        <td>2004</td>
+                        <td>969</td>
+                        <td>16.34</td>
+                    </tr>
+                    <tr>
+                        <td>2005</td>
+                        <td>1182</td>
+                        <td>21.97</td>
+                    </tr>
+                    <tr>
+                        <td>2006</td>
+                        <td>1541</td>
+                        <td>30.36</td>
+                    </tr>
+                    <tr>
+                        <td>2007</td>
+                        <td>1860</td>
+                        <td>20.70</td>
+                    </tr>
+                    <tr>
+                        <td>2008</td>
+                        <td>2519</td>
+                        <td>35.43</td>
+                    </tr>
+                    <tr>
+                        <td>2009</td>
+                        <td>2686</td>
+                        <td>6.63</td>
+                    </tr>
+                    <tr>
+                        <td>2010</td>
+                        <td>3289</td>
+                        <td>22.43</td>
+                    </tr>
+                    <tr>
+                        <td>2011</td>
+                        <td>3580</td>
+                        <td>8.85</td>
+                    </tr>
+                    <tr>
+                        <td>2012</td>
+                        <td>3905</td>
+                        <td>9.08</td>
+                    </tr>
+                    <tr>
+                        <td>2013</td>
+                        <td>4042</td>
+                        <td>3.51</td>
+                    </tr>
+                    <tr>
+                        <td>2014</td>
+                        <td>4875</td>
+                        <td>20.61</td>
+                    </tr>
+                    <tr>
+                        <td>2015</td>
+                        <td>5869</td>
+                        <td>20.42</td>
+                    </tr>
+                    <tr>
+                        <td>2016</td>
+                        <td>7120</td>
+                        <td>21.29</td>
+                    </tr>
+                    <tr>
+                        <td>2017</td>
+                        <td>8302</td>
+                        <td>16.60</td>
+                    </tr>
+                    <tr>
+                        <td>2018</td>
+                        <td>9336</td>
+                        <td>12.47</td>
+                    </tr>
+                    <tr>
+                        <td>2019</td>
+                        <td>10233</td>
+                        <td>9.62</td>
+                    </tr>
+                    <tr>
+                        <td>2020</td>
+                        <td>12665</td>
+                        <td>23.77</td>
+                    </tr>
+                    <tr>
+                        <td>2021</td>
+                        <td>12531</td>
+                        <td>-1.06</td>
+                    </tr>
+                    <tr>
+                        <td>2022</td>
+                        <td>12121</td>
+                        <td>-3.27</td>
+                    </tr>
+                    <tr>
+                        <td>2023</td>
+                        <td>12196</td>
+                        <td>0.62</td>
+                    </tr>
+                    <tr>
+                        <td>2024</td>
+                        <td>12862</td>
+                        <td>5.46</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+    <script>
+        const year_aut = [
+            "1991", "1992", "1993", "1994", "1995", "1996", "1997", "1998", "1999",
+            "2000", "2001", "2002", "2003", "2004", "2005", "2006", "2007", "2008", "2009",
+            "2010", "2011", "2012", "2013", "2014", "2015", "2016", "2017", "2018", "2019",
+            "2020", "2021", "2022", "2023", "2024"
+        ];
+
+        const cant_aut = [
+            161, 250, 245, 309, 283, 315, 381, 371, 403,
+            437, 358, 578, 833, 969, 1182, 1541, 1860, 2519, 2686,
+            3289, 3580, 3905, 4042, 4875, 5869, 7120, 8302, 9336, 10233,
+            12665, 12531, 12121, 12196, 12862
+        ];
+
+        // Calcular la TVI
+        const tvi = [];
+        for (let i = 1; i < cant_aut.length; i++) {
+            const prev = cant_aut[i - 1];
+            const current = cant_aut[i];
+            const variation = ((current - prev) / prev) * 100;
+            tvi.push(variation.toFixed(2));
+        }
+
+        // Etiquetas para TVI (sin <=1990)
+        const year_labels = year_aut.slice(1);
+
+        // Gráfico
+        const ctx = document.getElementById('tviChart').getContext('2d');
+        new Chart(ctx, {
+            type: 'line',
+            data: {
+                labels: year_labels,
+                datasets: [{
+                    label: 'Year-over-Year Growth Rate (%)',
+                    data: tvi,
+                    borderColor: '#ff6384',
+                    backgroundColor: 'rgba(255, 99, 132, 0.4)',
+                    fill: true,
+                    tension: 0.3,
+                    pointRadius: 4,
+                    pointBackgroundColor: '#ff6384',
+                    pointHoverRadius: 6
+                }]
+            },
+            options: {
+                responsive: true,
+                scales: {
+                    y: {
+                        title: {
+                            display: true,
+                            text: '% Change'
+                        },
+                        ticks: {
+                            callback: value => `${value}%`
+                        }
+                    },
+                    x: {
+                        title: {
+                            display: true,
+                            text: 'Year'
+                        }
+                    }
+                },
+                plugins: {
+                    title: {
+                        display: true,
+                        text: 'Year-over-Year Growth Rate of Authors by Year'
+                    },
+                    tooltip: {
+                        callbacks: {
+                            label: ctx => `${ctx.dataset.label}: ${ctx.parsed.y}%`
+                        }
+                    }
+                }
+            }
+        });
+    </script>
+</body>
+
+</html>
