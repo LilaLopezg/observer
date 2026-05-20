@@ -73,25 +73,25 @@ if (isset($_SESSION['usuario'])) {
                             <div class="row mb-3">
                                 <div class="col-md-4 mb-3">
                                     <label for="issn" class="form-label fw-semibold">ISSN</label>
-                                    <input type="text" class="form-control" id="issn" placeholder="Todos">
+                                    <input type="text" class="form-control" id="issn" placeholder="All">
                                 </div>
                                 <div class="col-md-4 mb-3">
                                     <label for="autor" class="form-label fw-semibold">Main Author</label>
-                                    <input type="text" class="form-control" id="autor" placeholder="Todos">
+                                    <input type="text" class="form-control" id="autor" placeholder="All">
                                 </div>
                                 <div class="col-md-4 mb-3">
                                     <label for="universidad" class="form-label fw-semibold">University</label>
-                                    <input type="text" class="form-control" id="universidad" placeholder="Todos">
+                                    <input type="text" class="form-control" id="universidad" placeholder="All">
                                 </div>
                             </div>
                             <div class="row">
                                 <div class="col-md-4 mb-3">
                                     <label for="ciudad" class="form-label fw-semibold">City</label>
-                                    <input type="text" class="form-control" id="ciudad" placeholder="Todos">
+                                    <input type="text" class="form-control" id="ciudad" placeholder="All">
                                 </div>
                                 <div class="col-md-4 mb-3">
                                     <label for="pais" class="form-label fw-semibold">Country</label>
-                                    <input type="text" class="form-control" id="pais" placeholder="Todos">
+                                    <input type="text" class="form-control" id="pais" placeholder="All">
                                 </div>
                                 <div class="col-md-4 d-flex align-items-end mb-3">
                                     <button type="button" class="btn btn-dark w-100" id="consultar" style="background-color: rgb(97, 178, 213); 
